@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f8f3">
+  <meta name="description" content="Portafolio de Edwin Esneider Moreno Moreno, aprendiz ADSO del SENA. Desarrollo backend, APIs REST y aplicaciones full stack.">
+  <meta property="og:title" content="Edwin Moreno — Portafolio de desarrollo de software">
+  <meta property="og:description" content="Proyectos de software, arquitectura y soluciones para negocios reales.">
+  <title>Edwin Moreno — Desarrollo de software</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>try{const t=localStorage.getItem('em-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inicio">Ir al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="Edwin Moreno, inicio"><span class="brand-mark">em<span>.</span></span><span>Edwin Moreno</span></a>
+      <nav aria-label="Navegación principal"><a href="#proyectos">Proyectos</a><a href="#competencias">Competencias</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+      <div class="header-actions">
+        <button class="theme-switch" id="theme-toggle" type="button" aria-label="Cambiar tema"><span id="theme-icon" aria-hidden="true">☀</span></button>
+        <a class="btn small outline" href="CV_Edwin_Moreno.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="availability"><span></span> Etapa productiva SENA · Abril de 2027</div>
+        <h1 id="hero-title">Edwin <em>Moreno</em></h1>
+        <p class="role">Desarrollador backend y full stack</p>
+        <p class="lead">Desarrollo APIs y aplicaciones para gestionar pedidos, ventas y producción agropecuaria. Trabajo con Python, Go y PostgreSQL.</p>
+        <div class="hero-actions"><a class="btn primary" href="#proyectos">Ver proyectos <span>↓</span></a><a class="btn outline" href="https://github.com/esneidermoo19" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+        <div class="location"><i></i> Vélez, Santander · Colombia</div>
+      </div>
+      <div class="spot" aria-label="Proyectos destacados">
+        <button class="stage" data-case="comanda" aria-label="Ver Comanda">
+          <span class="desk"><img src="assets/comanda-dashboard.webp" alt="Panel de caja de Comanda" fetchpriority="high"></span>
+          <span class="phone"><img src="assets/comanda-mobile-order.webp" alt="Registro de pedido en celular"></span>
+        </button>
+        <div class="spot-foot"><button class="spot-title" data-case="comanda" aria-live="polite">Comanda ↗</button>
+        <div class="steps"><button aria-label="Proyecto anterior">←</button><span>01 / 04</span><button aria-label="Proyecto siguiente">→</button></div></div>
+      </div>
+    </section>
+    <section class="wrap projects section" id="proyectos" aria-labelledby="projects-title">
+      <div class="project-nav">
+      <h2 id="projects-title">Proyectos seleccionados</h2>
+      <div class="filter-row"><div class="filters" role="group" aria-label="Filtrar proyectos"><button class="active" type="button" data-filter="all" aria-pressed="true">Todos</button><button type="button" data-filter="fullstack" aria-pressed="false">Full stack</button><button type="button" data-filter="backend" aria-pressed="false">Backend</button><button type="button" data-filter="public" aria-pressed="false">Código público</button></div><span id="result-count" aria-live="polite">5 proyectos</span></div>
+      </div><div class="project-grid">
+        <article class="project-card large" data-type="fullstack">
+          <button class="card-media comanda-media" type="button" data-case="comanda" aria-label="Explorar Comanda"><img src="assets/comanda-dark.webp" alt="Comanda: panel de mesas y pedidos" loading="lazy"><span class="media-action" aria-hidden="true">↗</span></button>
+          <div class="card-copy"><div class="card-meta"><span>Restaurantes · Full stack</span><span>Repositorio privado</span></div><h3>Comanda</h3><p>Conecta la toma de pedidos en el móvil con la operación de caja. Gestión de mesas, cobros por comensal y trabajo sin conexión.</p><div class="tags"><span>Go</span><span>PostgreSQL</span><span>React</span><span>React Native</span></div><button class="case-link" type="button" data-case="comanda">Explorar proyecto <span>↗</span></button></div>
+        </article>
+        <article class="project-card large" data-type="backend">
+          <button class="card-media finca-media" type="button" data-case="finca" aria-label="Explorar FincaTerra"><img src="assets/finca-cover.webp" alt="FincaTerra: panel de gestión agropecuaria en escritorio y móvil" loading="lazy"><span class="media-action" aria-hidden="true">↗</span></button>
+          <div class="card-copy"><div class="card-meta"><span>Agrotech · Backend</span><span>Repositorio privado</span></div><h3>FincaTerra</h3><p>Plataforma de gestión agropecuaria con módulos de avicultura, ganado, bijao y finanzas. Trazabilidad y datos en una sola aplicación.</p><div class="tags"><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>pytest</span></div><button class="case-link" type="button" data-case="finca">Explorar proyecto <span>↗</span></button></div>
+        </article>
+        <article class="project-card" data-type="fullstack">
+          <button class="card-media tendi-media" type="button" data-case="tienda" aria-label="Explorar TendiVentas"><img src="assets/tendi-pos.webp" alt="TendiVentas: catálogo de productos y punto de venta" loading="lazy"><span class="media-action" aria-hidden="true">↗</span></button>
+          <div class="card-copy"><div class="card-meta"><span>Comercio · Full stack</span><span>Privado</span></div><h3>TendiVentas</h3><p>Punto de venta web y móvil con inventario, caja, cobros, alertas de stock y reportes.</p><div class="tags"><span>FastAPI</span><span>Flutter</span><span>PostgreSQL</span></div><button class="case-link" type="button" data-case="tienda">Explorar proyecto <span>↗</span></button></div>
+        </article>
+        <article class="project-card" data-type="fullstack public">
+          <button class="card-media zuapi-media" type="button" data-case="zuapi" aria-label="Explorar App-Zuapi"><img src="assets/zuapi-remove.webp" alt="Zuapi: herramienta de eliminación de fondo de imágenes" loading="lazy"><span class="media-action" aria-hidden="true">↗</span></button>
+          <div class="card-copy"><div class="card-meta"><span>Utilidades · Full stack</span><span>Código público</span></div><h3>App-Zuapi</h3><p>Conversión de documentos, OCR, procesamiento de audio y PDF y eliminación de fondos.</p><div class="tags"><span>FastAPI</span><span>React</span><span>FFmpeg</span><span>OCR</span></div><button class="case-link" type="button" data-case="zuapi">Explorar proyecto <span>↗</span></button><a class="repo-link" href="https://github.com/esneidermoo19/App-Zuapi" target="_blank" rel="noopener noreferrer">Repositorio GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-type="backend public">
+          <button class="card-media hotel-media" type="button" data-case="hotel" aria-label="Explorar arquitectura de Hotel Fast"><div class="hotel-diagram"><p>Hotel PMS · Arquitectura conceptual</p><div class="hotel-api">FastAPI <span>REST API</span></div><div class="hotel-line"></div><div class="hotel-modules"><span>Reservas</span><span>Habitaciones</span><span>Cuentas</span></div><div class="hotel-line"></div><div class="hotel-db">PostgreSQL</div></div><span class="media-action" aria-hidden="true">↗</span></button>
+          <div class="card-copy"><div class="card-meta"><span>Hotelería · Backend</span><span>Código público</span></div><h3>Hotel_Fast</h3><p>API de gestión hotelera para reservas, huéspedes, consumos, pagos y administración de roles.</p><div class="tags"><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL</span></div><button class="case-link" type="button" data-case="hotel">Ver arquitectura y alcance <span>↗</span></button><a class="repo-link" href="https://github.com/esneidermoo19/Hotel_Fast" target="_blank" rel="noopener noreferrer">Repositorio GitHub ↗</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="skills-section" id="competencias">
+      <div class="wrap section">
+        <div class="section-heading"><div><p class="eyebrow">Competencias</p><h2>Herramientas y tecnologías</h2></div><p>Trabajo con contratos claros, datos consistentes, código modular y pruebas automatizadas.</p></div>
+        <div class="skill-grid">
+          <article><span class="skill-icon" aria-hidden="true">{ }</span><h3>Backend y APIs</h3><p>Python, FastAPI, Go, Chi, REST, JWT y WebSockets.</p><div class="tags"><span>Arquitectura modular</span><span>OpenAPI</span></div></article>
+          <article><span class="skill-icon" aria-hidden="true">▤</span><h3>Datos y persistencia</h3><p>PostgreSQL, SQLite, Supabase, SQLAlchemy y Alembic.</p><div class="tags"><span>Modelado relacional</span><span>Migraciones</span></div></article>
+          <article><span class="skill-icon" aria-hidden="true">▱</span><h3>Frontend y móvil</h3><p>TypeScript, React, React Native, Expo, Flutter y Dart.</p><div class="tags"><span>Diseño responsive</span><span>Integración de APIs</span></div></article>
+          <article><span class="skill-icon" aria-hidden="true">✓</span><h3>Calidad y despliegue</h3><p>Git, GitHub Actions, Docker, pytest, Vitest y Gherkin.</p><div class="tags"><span>SDD + BDD</span><span>Pruebas automatizadas</span></div></article>
+        </div>
+        <div class="workflow"><div><strong>Especificar</strong><span>Requisitos y escenarios</span></div><div><strong>Diseñar</strong><span>API y modelo de datos</span></div><div><strong>Implementar</strong><span>Módulos y pruebas</span></div><div><strong>Validar</strong><span>Integración y despliegue</span></div></div>
+      </div>
+    </section>
+    <section class="wrap section profile" id="sobre-mi">
+      <div><p class="eyebrow">Sobre mí</p><h2>Edwin Esneider Moreno Moreno</h2><p class="lead">Estudio Análisis y Desarrollo de Software en el SENA. Me interesa crear sistemas que faciliten el trabajo de las personas, desde pequeños comercios hasta operaciones agropecuarias y hoteleras.</p><p>Antes de programar, documento las reglas del negocio y las convierto en escenarios de prueba con Gherkin.</p></div>
+      <article class="education"><p class="eyebrow">Formación</p><h3>Tecnólogo en Análisis y Desarrollo de Software</h3><p>SENA · Centro de Formación Agroempresarial del Oriente</p><div class="education-bottom"><div><span>Etapa productiva</span><strong>26 de abril – 24 de octubre de 2027</strong><small>Disponibilidad para contrato de aprendizaje (6 meses).</small></div><a href="CV_Edwin_Moreno.pdf" class="btn outline small" download>CV ↓</a></div></article>
+    </section>
+    <section class="contact" id="contacto"><div class="wrap contact-inner"><div><p class="eyebrow">Contacto</p><h2>¿Trabajamos juntos?</h2><p>Busco una oportunidad para realizar mi etapa productiva SENA y aportar a un equipo de desarrollo backend o full stack.</p></div><div class="contact-links"><a class="btn primary" href="mailto:morenomoedwin09@gmail.com">Escríbeme <span aria-hidden="true">↗</span></a><a href="mailto:morenomoedwin09@gmail.com">morenomoedwin09@gmail.com</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/esneidermoo19">github.com/esneidermoo19 ↗</a></div></div></section>
+  </main>
+  <footer class="wrap footer"><span>Edwin Esneider Moreno Moreno</span><a href="https://github.com/esneidermoo19" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#inicio">Volver al inicio ↑</a></footer>
+  <dialog id="dialog" aria-labelledby="case-title"><div class="dialog-header"><div><p class="eyebrow" id="case-kind"></p><h2 id="case-title"></h2></div><button class="close-dialog" type="button" aria-label="Cerrar caso de estudio">×</button></div><div id="case-content"></div></dialog>
+</body>
+</html>
+
