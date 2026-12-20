@@ -37,6 +37,16 @@ const cases = {
     repo:"https://github.com/esneidermoo19/App-Zuapi",
     gallery:[["zuapi-home","Conversor de archivos"],["zuapi-convert","Conversión de PDF a Word"],["zuapi-remove","Eliminación de fondo"],["zuapi-merge","Unión de archivos PDF"],["zuapi-markdown","Conversión a Markdown"],["zuapi-mobile","Interfaz móvil"]]
   },
+  contratos: {
+    name:"Contratos Inteligentes",kind:"Blockchain · Proyecto académico · Código público",
+    problem:"¿Cómo comprobar quién puede votar, certificar un lote o autorizar un pago y en qué condiciones puede hacerlo?",
+    solution:"Implementé cinco contratos independientes en Solidity y una interfaz para consultar sus estados en la red de pruebas Sepolia. La consulta funciona sin billetera.",
+    features:["Criolab pone un lote en cuarentena si se rompe la cadena de frío.","La Colmena certifica la miel según resultados de laboratorio.","La Asamblea valida la autorización de cada votante y evita votos duplicados.","AgroPay libera el pago tras la aprobación del lote y la confirmación del comprador.","GovTrust limita cada desembolso a un hito aprobado y al saldo disponible."],
+    arch:[["Contratos","Solidity"],["Pruebas","Hardhat · Mocha · Chai"],["Red de pruebas","Ethereum Sepolia"],["Interacción opcional","MetaMask"]],
+    scope:"El informe del proyecto documenta 220 pruebas aprobadas. Es un ejercicio académico sin auditoría externa que utiliza fondos de prueba.",
+    repo:"https://github.com/esneidermoo19/Contratos-Inteligentes",
+    gallery:[["eth-01-portal-escritorio","Portal de los cinco contratos en escritorio"],["eth-01-portal-celular","Portal de los cinco contratos en celular"],["eth-02-frio-escritorio","Criolab · Cadena de frío en escritorio"],["eth-02-frio-celular","Criolab · Cadena de frío en celular"],["eth-03-miel-escritorio","La Colmena · Certificación de miel en escritorio"],["eth-03-miel-celular","La Colmena · Certificación de miel en celular"],["eth-04-votacion-escritorio","La Asamblea · Votación en escritorio"],["eth-04-votacion-celular","La Asamblea · Votación en celular"],["eth-05-agropay-escritorio","El Mercado · AgroPay en escritorio"],["eth-05-agropay-celular","El Mercado · AgroPay en celular"],["eth-06-govtrust-escritorio","La Obra · GovTrust en escritorio"],["eth-06-govtrust-celular","La Obra · GovTrust en celular"]]
+  },
   hotel: {
     name:"Hotel_Fast",kind:"Backend · Hotelería · Código público",
     problem:"Un hotel necesita coordinar reservas, habitaciones, huéspedes y cobros de forma centralizada.",
@@ -109,6 +119,7 @@ dialog.addEventListener("close",()=>{document.body.style.overflow="";opener?.foc
 const highlights=[
   ["comanda","comanda-dashboard","comanda-mobile-order"],
   ["finca","finca-dark",null],
+  ["contratos","eth-01-portal-escritorio","eth-01-portal-celular"],
   ["tienda","tendi-dark","tendi-mobile"],
   ["zuapi","zuapi-home","zuapi-mobile"]
 ];
@@ -120,7 +131,7 @@ function moveHighlight(delta){
   spot.querySelectorAll("[data-case]").forEach(b=>b.dataset.case=key);
   spot.querySelector(".stage").setAttribute("aria-label","Ver "+name);
   spot.querySelector(".spot-title").textContent=name+" ↗";
-  spot.querySelector(".steps span").textContent="0"+(current+1)+" / 04";
+  spot.querySelector(".steps span").textContent="0"+(current+1)+" / 0"+highlights.length;
   spot.querySelector(".desk").replaceChildren(imageFor(wide,name+" en escritorio"));
   spot.querySelector(".phone").hidden=!small;
   if(small)spot.querySelector(".phone").replaceChildren(imageFor(small,name+" en celular"));
