@@ -53,7 +53,12 @@ h2{font-size:clamp(2.1rem,3.3vw,3rem)}.project-grid{grid-template-columns:repeat
 #case-content{grid-template-columns:minmax(0,1fr)}
 #case-content>*,.gallery-figure,.gallery-thumbs,.gallery-caption,.dialog-header>div{min-width:0}
 .gallery-thumbs{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
-.gallery-stage img{min-width:0;object-fit:contain}
+#case-content,.gallery,.gallery-figure,.gallery-stage,.gallery-controls,.gallery-thumbs{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+.gallery{contain:inline-size}
+.gallery-thumbs{contain:inline-size}
+.gallery-stage{display:flex;justify-content:center;align-items:center;height:min(56dvh,530px);padding:8px}
+.gallery-stage img{display:block;flex:none;width:auto;height:auto;max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center;margin:auto}
+@media(max-width:540px){.gallery-stage{height:min(48dvh,430px)}}
 .gallery-caption,.dialog-header h2,.case-arch small{overflow-wrap:anywhere}
 .gallery-controls button{flex:none;white-space:nowrap}
 @media(max-width:540px){
@@ -65,5 +70,5 @@ h2{font-size:clamp(2.1rem,3.3vw,3rem)}.project-grid{grid-template-columns:repeat
  .case-actions .btn{white-space:normal;text-align:center}
 }
 @media(max-width:540px){
- .gallery-stage:has(img[src*="-escritorio.webp"]){height:auto;aspect-ratio:1.55}
+ .gallery-stage:has(img[src*="-escritorio.webp"]){height:min(48dvh,58vw);aspect-ratio:auto}
 }
