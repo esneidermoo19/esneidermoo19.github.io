@@ -10,7 +10,7 @@ const cases = {
     gallery:[["comanda-dashboard","Panel de mesas y pedidos"],["comanda-login","Inicio de sesión"],["comanda-payment","Cobro de una mesa"],["comanda-dark","Panel de caja en modo oscuro"],["comanda-mobile-tables","Selección de mesas en móvil"],["comanda-mobile-order","Registro de pedido en móvil"]]
   },
   finca: {
-    name:"FincaTerra",kind:"Backend · Agrotech · Repositorio privado",
+    name:"FincaTerra",kind:"Full Stack · Agrotech · Repositorio privado",
     problem:"Una finca necesita registrar producción, animales, cultivos e ingresos de forma consistente, sin depender de registros dispersos.",
     solution:"Un backend REST modular con cuatro áreas de negocio, trazabilidad de inventario y operaciones económicas, acompañado de una interfaz de gestión. Los contratos se documentan con OpenAPI y escenarios Gherkin.",
     features:["Avicultura: galpones, lotes, producción, mortalidad y ventas.","Ganado: identificación individual, compras, ventas, pesajes y sanidad.","Bijao: terrenos, siembra, cosecha, stock y ventas.","Finanzas: consolidación de ingresos y egresos por módulo."],
