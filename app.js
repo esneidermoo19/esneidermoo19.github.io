@@ -55,7 +55,7 @@ const cases = {
     arch:[["Cliente web","React · TypeScript · Vite"],["Cliente multiplataforma","Flutter · Dart"],["API y persistencia","FastAPI · SQLAlchemy · PostgreSQL"],["Calidad y migraciones","pytest · Alembic"]],
     scope:"Repositorio público con código y documentación. Las capturas muestran la interfaz web real ejecutada localmente con datos de demostración ficticios.",
     repo:"https://github.com/esneidermoo19/Hotel_Fast",
-    gallery:[["hotel-dashboard","Panel de recepción y estado de habitaciones"],["hotel-habitaciones","Gestión de habitaciones y limpieza"],["hotel-calendario","Calendario de reservas"],["hotel-reservas","Listado de reservas"],["hotel-reportes","Reportes de ingresos, ocupación y consumos"],["hotel-login","Inicio de sesión"]]
+    gallery:[["hotel-dashboard","Panel de recepción y estado de habitaciones"],["hotel-mobile","Panel de recepción en celular"],["hotel-habitaciones","Gestión de habitaciones y limpieza"],["hotel-calendario","Calendario de reservas"],["hotel-reservas","Listado de reservas"],["hotel-reportes","Reportes de ingresos, ocupación y consumos"],["hotel-login","Inicio de sesión"]]
   }
 };
 const root=document.documentElement;
@@ -123,7 +123,7 @@ const highlights=[
   ["contratos","eth-01-portal-escritorio","eth-01-portal-celular"],
   ["tienda","tendi-dark","tendi-mobile"],
   ["zuapi","zuapi-home","zuapi-mobile"],
-  ["hotel","hotel-dashboard",null]
+  ["hotel","hotel-dashboard","hotel-mobile"]
 ];
 let current=0;
 const spot=document.querySelector(".spot");
