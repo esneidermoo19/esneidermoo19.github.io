@@ -48,13 +48,14 @@ const cases = {
     gallery:[["eth-portal-completo","Portal de los cinco contratos en escritorio"],["eth-01-portal-celular","Portal de los cinco contratos en celular"],["eth-02-frio-escritorio","Criolab · Cadena de frío en escritorio"],["eth-02-frio-celular","Criolab · Cadena de frío en celular"],["eth-03-miel-escritorio","La Colmena · Certificación de miel en escritorio"],["eth-03-miel-celular","La Colmena · Certificación de miel en celular"],["eth-04-votacion-escritorio","La Asamblea · Votación en escritorio"],["eth-04-votacion-celular","La Asamblea · Votación en celular"],["eth-05-agropay-escritorio","El Mercado · AgroPay en escritorio"],["eth-05-agropay-celular","El Mercado · AgroPay en celular"],["eth-06-govtrust-escritorio","La Obra · GovTrust en escritorio"],["eth-06-govtrust-celular","La Obra · GovTrust en celular"]]
   },
   hotel: {
-    name:"Hotel_Fast",kind:"Backend · Hotelería · Código público",
+    name:"Hotel Fast",kind:"Full stack · Hotelería · Código público",
     problem:"Un hotel necesita coordinar reservas, habitaciones, huéspedes y cobros de forma centralizada.",
-    solution:"API REST para gestión hotelera con autenticación, catálogos, roles y auditoría, respaldada por una base de datos relacional.",
-    features:["Gestión de habitaciones, reservas y huéspedes.","Procesos de check-in, check-out y extensión de estadía.","Consumos, pagos y cálculo de cuentas.","Administración de usuarios, permisos y auditoría."],
-    arch:[["API","FastAPI · REST"],["Persistencia","SQLAlchemy · PostgreSQL"],["Migraciones","Alembic"],["Validación","pytest"]],
-    scope:"Repositorio público con código y documentación. La representación visual del proyecto es conceptual, no una captura de una interfaz.",
-    repo:"https://github.com/esneidermoo19/Hotel_Fast"
+    solution:"Sistema PMS con una interfaz web de recepción y administración, conectada a una API REST modular con autenticación, permisos y auditoría.",
+    features:["Panel de recepción con llegadas, salidas, ocupación y recaudación.","Calendario visual, gestión de habitaciones, reservas y huéspedes.","Procesos de check-in, check-out y extensión de estadía.","Consumos, pagos, cuentas y reportes de ingresos y ocupación.","Administración de usuarios, permisos y auditoría."],
+    arch:[["Cliente web","React · TypeScript · Vite"],["Cliente multiplataforma","Flutter · Dart"],["API y persistencia","FastAPI · SQLAlchemy · PostgreSQL"],["Calidad y migraciones","pytest · Alembic"]],
+    scope:"Repositorio público con código y documentación. Las capturas muestran la interfaz web real ejecutada localmente con datos de demostración ficticios.",
+    repo:"https://github.com/esneidermoo19/Hotel_Fast",
+    gallery:[["hotel-dashboard","Panel de recepción y estado de habitaciones"],["hotel-habitaciones","Gestión de habitaciones y limpieza"],["hotel-calendario","Calendario de reservas"],["hotel-reservas","Listado de reservas"],["hotel-reportes","Reportes de ingresos, ocupación y consumos"],["hotel-login","Inicio de sesión"]]
   }
 };
 const root=document.documentElement;
@@ -121,7 +122,8 @@ const highlights=[
   ["finca","finca-dark",null],
   ["contratos","eth-01-portal-escritorio","eth-01-portal-celular"],
   ["tienda","tendi-dark","tendi-mobile"],
-  ["zuapi","zuapi-home","zuapi-mobile"]
+  ["zuapi","zuapi-home","zuapi-mobile"],
+  ["hotel","hotel-dashboard",null]
 ];
 let current=0;
 const spot=document.querySelector(".spot");
