@@ -161,6 +161,16 @@ function moveHighlight(delta){
 }
 document.querySelectorAll(".spot .steps button").forEach((b,i)=>b.addEventListener("click",()=>moveHighlight(i?1:-1)));
 
+// Tecnologías: muestra los proyectos donde se usó cada una
+const techButtons=[...document.querySelectorAll("[data-uses]")];
+techButtons.forEach(btn=>btn.addEventListener("click",()=>{
+  const uses=btn.dataset.uses.split(" ");
+  techButtons.forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));
+  document.querySelectorAll("[data-project]").forEach(a=>a.hidden=!uses.includes(a.dataset.project));
+  $(".stack-projects").classList.toggle("single",uses.length===1);
+  $("#stack-now").textContent=btn.textContent+", en "+uses.length+(uses.length===1?" proyecto":" proyectos");
+}));
+
 // Copiar correo
 const copy=$("#copy-mail");
 copy.addEventListener("click",async()=>{

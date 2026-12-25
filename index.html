@@ -17,12 +17,12 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Edwin Moreno, desarrollador backend y full stack, junto al panel de Comanda">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Edwin Esneider Moreno Moreno","alternateName":"Edwin Moreno","url":"https://esneidermoo19.github.io/","jobTitle":"Desarrollador backend y full stack","sameAs":["https://github.com/esneidermoo19"],"knowsAbout":["Python","FastAPI","Go","PostgreSQL","React","Flutter"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Edwin Esneider Moreno Moreno","alternateName":"Edwin Moreno","url":"https://esneidermoo19.github.io/","jobTitle":"Desarrollador backend y full stack","sameAs":["https://github.com/esneidermoo19","https://www.linkedin.com/in/edwin-moreno-moreno-665919456"],"knowsAbout":["Python","FastAPI","Go","PostgreSQL","React","Flutter"]}</script>
   <link rel="preload" href="assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <script>{let t;try{t=localStorage.getItem('em-theme')}catch{}document.documentElement.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'}</script>
-  <script defer src="app.js?v=2"></script>
+  <script defer src="app.js?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#inicio">Ir al contenido</a>
@@ -36,8 +36,8 @@
   <main id="inicio">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title"><span class="hero-name">Edwin Moreno, desarrollador backend y full stack</span> Convierto problemas reales en software que funciona.</h1>
-        <p class="lead">Desarrollo APIs y aplicaciones web y móviles, desde la base de datos hasta la interfaz. Trabajo con Python, Go y PostgreSQL.</p>
+        <h1 id="hero-title"><span class="hero-name">Edwin Moreno, desarrollador backend y full stack</span> Desarrollo de software de principio a fin</h1>
+        <p class="lead">Creo APIs y aplicaciones web y móviles, desde la base de datos hasta la interfaz. Trabajo con Python, Go y PostgreSQL.</p>
         <div class="hero-actions"><a class="btn primary" href="#proyectos">Ver proyectos</a><a class="btn outline" href="#contacto">Contactarme</a></div>
         <p class="availability"><strong>Disponible desde el 26 de abril de 2027</strong> para etapa productiva SENA, con contrato de aprendizaje de 6 meses, en Colombia.</p>
       </div>
@@ -122,11 +122,19 @@
     <section class="stack-section" id="stack" aria-labelledby="stack-title">
       <div class="wrap section">
         <h2 id="stack-title">Con qué trabajo y dónde lo usé</h2>
-        <div class="stack">
-          <div class="stack-card"><span class="stack-icon" aria-hidden="true">{ }</span><h3>Backend</h3><dl><div><dt>Python y FastAPI</dt><dd><a href="#proyecto-finca">FincaTerra</a><a href="#proyecto-tienda">TendiVentas</a><a href="#proyecto-zuapi">App-Zuapi</a><a href="#proyecto-hotel">Hotel Fast</a></dd></div><div><dt>Go, Chi y WebSockets</dt><dd><a href="#proyecto-comanda">Comanda</a></dd></div></dl></div>
-          <div class="stack-card"><span class="stack-icon" aria-hidden="true">▤</span><h3>Datos</h3><dl><div><dt>PostgreSQL</dt><dd><a href="#proyecto-comanda">Comanda</a><a href="#proyecto-finca">FincaTerra</a><a href="#proyecto-tienda">TendiVentas</a><a href="#proyecto-hotel">Hotel Fast</a></dd></div><div><dt>SQLAlchemy</dt><dd><a href="#proyecto-finca">FincaTerra</a><a href="#proyecto-tienda">TendiVentas</a><a href="#proyecto-hotel">Hotel Fast</a></dd></div><div><dt>Alembic (migraciones)</dt><dd><a href="#proyecto-finca">FincaTerra</a><a href="#proyecto-hotel">Hotel Fast</a></dd></div></dl></div>
-          <div class="stack-card"><span class="stack-icon" aria-hidden="true">▱</span><h3>Web y móvil</h3><dl><div><dt>React y TypeScript</dt><dd><a href="#proyecto-comanda">Comanda</a><a href="#proyecto-zuapi">App-Zuapi</a><a href="#proyecto-hotel">Hotel Fast</a></dd></div><div><dt>Flutter</dt><dd><a href="#proyecto-tienda">TendiVentas</a><a href="#proyecto-hotel">Hotel Fast</a></dd></div><div><dt>React Native y Expo</dt><dd><a href="#proyecto-comanda">Comanda</a></dd></div></dl></div>
-          <div class="stack-card"><span class="stack-icon" aria-hidden="true">✓</span><h3>Pruebas</h3><dl><div><dt>pytest</dt><dd><a href="#proyecto-finca">FincaTerra</a><a href="#proyecto-tienda">TendiVentas</a><a href="#proyecto-hotel">Hotel Fast</a></dd></div><div><dt>Gherkin y OpenAPI</dt><dd><a href="#proyecto-finca">FincaTerra</a></dd></div><div><dt>Hardhat, Mocha y Chai</dt><dd><a href="#proyecto-contratos">Contratos Inteligentes</a></dd></div></dl></div>
+        <p class="stack-hint">Elige una tecnología y mira en qué proyectos la usé.</p>
+        <div class="stack"><div class="stack-groups">
+          <div role="group" aria-label="Backend"><h3>Backend</h3><div class="stack-options"><button type="button" data-uses="finca tienda zuapi hotel" aria-pressed="true">Python y FastAPI</button><button type="button" data-uses="comanda" aria-pressed="false">Go, Chi y WebSockets</button></div></div>
+          <div role="group" aria-label="Datos"><h3>Datos</h3><div class="stack-options"><button type="button" data-uses="comanda finca tienda hotel" aria-pressed="false">PostgreSQL</button><button type="button" data-uses="finca tienda hotel" aria-pressed="false">SQLAlchemy</button><button type="button" data-uses="finca hotel" aria-pressed="false">Alembic</button></div></div>
+          <div role="group" aria-label="Web y móvil"><h3>Web y móvil</h3><div class="stack-options"><button type="button" data-uses="comanda zuapi hotel" aria-pressed="false">React y TypeScript</button><button type="button" data-uses="tienda hotel" aria-pressed="false">Flutter</button><button type="button" data-uses="comanda" aria-pressed="false">React Native y Expo</button></div></div>
+          <div role="group" aria-label="Pruebas"><h3>Pruebas</h3><div class="stack-options"><button type="button" data-uses="finca tienda hotel" aria-pressed="false">pytest</button><button type="button" data-uses="finca" aria-pressed="false">Gherkin y OpenAPI</button><button type="button" data-uses="contratos" aria-pressed="false">Hardhat, Mocha y Chai</button></div></div></div>
+          <div class="stack-result"><p id="stack-now" aria-live="polite">Python y FastAPI, en 4 proyectos</p><div class="stack-projects">
+            <a href="#proyecto-comanda" data-project="comanda" hidden><img src="assets/sm/comanda-dashboard.webp" alt="" loading="lazy" width="800" height="500"><span>Comanda</span></a>
+            <a href="#proyecto-finca" data-project="finca"><img src="assets/sm/finca-eggs.webp" alt="" loading="lazy" width="800" height="500"><span>FincaTerra</span></a>
+            <a href="#proyecto-tienda" data-project="tienda"><img src="assets/sm/tendi-pos.webp" alt="" loading="lazy" width="800" height="500"><span>TendiVentas</span></a>
+            <a href="#proyecto-zuapi" data-project="zuapi"><img src="assets/sm/zuapi-v2-home.webp" alt="" loading="lazy" width="800" height="500"><span>App-Zuapi</span></a>
+            <a href="#proyecto-contratos" data-project="contratos" hidden><img src="assets/sm/eth-01-portal-escritorio.webp" alt="" loading="lazy" width="800" height="500"><span>Contratos Inteligentes</span></a>
+            <a href="#proyecto-hotel" data-project="hotel"><img src="assets/sm/hotel-dashboard.webp" alt="" loading="lazy" width="800" height="500"><span>Hotel Fast</span></a></div></div>
         </div>
         <p class="also">También uso Git, GitHub Actions, Docker, Supabase, SQLite, JWT y Vitest.</p>
       </div>
@@ -144,7 +152,7 @@
       </div>
       <aside class="education" aria-label="Formación"><h3>Tecnólogo en Análisis y Desarrollo de Software</h3><p>SENA</p><dl><dt>Etapa productiva</dt><dd>26 de abril a 24 de octubre de 2027</dd><dt>Modalidad</dt><dd>Contrato de aprendizaje, 6 meses</dd></dl></aside>
     </section>
-    <section class="contact" id="contacto" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><h2 id="contact-title">¿Buscas aprendiz para 2027?</h2><p>Quiero hacer mi etapa productiva en un equipo de desarrollo backend o full stack.</p></div><div class="contact-links"><a class="btn primary" href="mailto:morenomoedwin09@gmail.com?subject=Etapa%20productiva%202027">Escribirme un correo</a><button class="btn outline" type="button" id="copy-mail" data-mail="morenomoedwin09@gmail.com" aria-live="polite">Copiar correo</button><p class="mail">morenomoedwin09@gmail.com</p><a class="text-link" target="_blank" rel="noopener noreferrer" href="https://github.com/esneidermoo19">github.com/esneidermoo19</a></div></div></section>
+    <section class="contact" id="contacto" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><h2 id="contact-title">¿Buscas aprendiz para 2027?</h2><p>Quiero hacer mi etapa productiva en un equipo de desarrollo backend o full stack.</p></div><div class="contact-links"><a class="btn primary" href="mailto:morenomoedwin09@gmail.com?subject=Etapa%20productiva%202027">Escribirme un correo</a><button class="btn outline" type="button" id="copy-mail" data-mail="morenomoedwin09@gmail.com" aria-live="polite">Copiar correo</button><p class="mail">morenomoedwin09@gmail.com</p><div class="profiles"><a class="text-link" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/edwin-moreno-moreno-665919456">LinkedIn</a><a class="text-link" target="_blank" rel="noopener noreferrer" href="https://github.com/esneidermoo19">GitHub</a></div></div></div></section>
   </main>
   <footer class="wrap footer"><span>Edwin Esneider Moreno Moreno</span><a href="#inicio">Volver al inicio</a></footer>
   <dialog id="dialog" aria-labelledby="case-title"><div class="dialog-header"><div><h2 id="case-title"></h2><p class="area" id="case-kind"></p></div><button class="close-dialog" type="button" aria-label="Cerrar caso">×</button></div><div id="case-content"></div></dialog>
