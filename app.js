@@ -31,11 +31,11 @@ const cases = {
     name:"App-Zuapi",kind:"Full stack · Utilidades · Código público",
     problem:"La conversión de archivos suele exigir herramientas separadas y operaciones de procesamiento que pueden bloquear la interfaz.",
     solution:"Una API de trabajos asíncronos recibe archivos, procesa en segundo plano y permite descargar el resultado, con una interfaz que organiza las operaciones por tipo de archivo.",
-    features:["Conversión de audio y documentos PDF/DOCX.","Eliminación de fondo de imágenes.","Unión y división de PDF y fotos a PDF.","Fotos a Word con OCR y documentos a Markdown."],
+    features:["Conversión de audio, PDF a Word y Word o Excel a PDF.","Eliminación de fondos, fotos a PDF o Word con OCR y conversión a Markdown.","Unión, división, organización, compresión y protección de PDF.","Temas claro y oscuro; instalación en Windows, Android, iPhone y iPad."],
     arch:[["Interfaz","React · TypeScript"],["API de trabajos","FastAPI"],["Procesamiento","FFmpeg · Tesseract"],["Resultados","Descarga de archivos"]],
-    scope:"Herramientas de conversión documentadas en el repositorio público.",
+    scope:"Diez herramientas de conversión y procesamiento disponibles en la web publicada y en las aplicaciones instalables.",
     repo:"https://github.com/esneidermoo19/App-Zuapi",
-    gallery:[["zuapi-home","Conversor de archivos en escritorio"],["zuapi-overview","Vista completa de las seis herramientas"],["zuapi-convert","Conversión de PDF a Word"],["zuapi-remove","Selección y vista previa de imagen para quitar fondo"],["zuapi-merge","Unión de archivos PDF"],["zuapi-markdown","Conversión a Markdown"],["zuapi-mobile","Interfaz móvil"]]
+    gallery:[["zuapi-v2-home","Inicio y conversor de audio · tema claro"],["zuapi-v2-dark","Inicio · tema oscuro"],["zuapi-v2-convert","PDF a Word"],["zuapi-v2-office","Word y Excel a PDF"],["zuapi-v2-remove","Eliminar fondo de imágenes"],["zuapi-v2-merge","Unir o dividir PDF"],["zuapi-v2-organize","Organizar páginas de PDF"],["zuapi-v2-compress","Comprimir PDF"],["zuapi-v2-protect","Proteger o desbloquear PDF"],["zuapi-v2-photos","Fotos a PDF o Word con OCR"],["zuapi-v2-markdown","Convertir a Markdown"],["zuapi-v2-downloads","Instalación en Windows, Android y iPhone"],["zuapi-v2-mobile","Interfaz móvil · tema claro"],["zuapi-v2-mobile-dark","Interfaz móvil · tema oscuro"]]
   },
   contratos: {
     name:"Contratos Inteligentes",kind:"Blockchain · Proyecto académico · Código público",
@@ -122,7 +122,7 @@ const highlights=[
   ["finca","finca-dark",null],
   ["contratos","eth-01-portal-escritorio","eth-01-portal-celular"],
   ["tienda","tendi-dark","tendi-mobile"],
-  ["zuapi","zuapi-home","zuapi-mobile"],
+  ["zuapi","zuapi-v2-home","zuapi-v2-mobile"],
   ["hotel","hotel-dashboard","hotel-mobile"]
 ];
 let current=0;
