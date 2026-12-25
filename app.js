@@ -35,7 +35,7 @@ const cases = {
     arch:[["Interfaz","React · TypeScript"],["API de trabajos","FastAPI"],["Procesamiento","FFmpeg · Tesseract"],["Resultados","Descarga de archivos"]],
     scope:"Herramientas de conversión documentadas en el repositorio público.",
     repo:"https://github.com/esneidermoo19/App-Zuapi",
-    gallery:[["zuapi-home","Conversor de archivos"],["zuapi-convert","Conversión de PDF a Word"],["zuapi-remove","Eliminación de fondo"],["zuapi-merge","Unión de archivos PDF"],["zuapi-markdown","Conversión a Markdown"],["zuapi-mobile","Interfaz móvil"]]
+    gallery:[["zuapi-home","Conversor de archivos en escritorio"],["zuapi-overview","Vista completa de las seis herramientas"],["zuapi-convert","Conversión de PDF a Word"],["zuapi-remove","Selección y vista previa de imagen para quitar fondo"],["zuapi-merge","Unión de archivos PDF"],["zuapi-markdown","Conversión a Markdown"],["zuapi-mobile","Interfaz móvil"]]
   },
   contratos: {
     name:"Contratos Inteligentes",kind:"Blockchain · Proyecto académico · Código público",
