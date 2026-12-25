@@ -54,7 +54,7 @@ nav a:hover{color:var(--accent)}
 
 /* Inicio */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:5%;padding-block:clamp(48px,5.5vw,84px)}
-.hero h1{font-size:clamp(2.7rem,4.9vw,4.5rem);line-height:1;letter-spacing:-.04em;font-weight:750}
+.hero h1{font-size:clamp(2.6rem,4.1vw,3.7rem);line-height:1.03;letter-spacing:-.04em;font-weight:750}
 .hero-name{display:block;margin-bottom:20px;font-size:1.2rem;line-height:1.35;letter-spacing:-.01em;font-weight:650;color:var(--accent);text-wrap:pretty}
 .hero .lead{margin-top:22px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
@@ -103,13 +103,15 @@ nav a:hover{color:var(--accent)}
 
 /* Stack */
 .stack-section{background:var(--panel);border-block:1px solid var(--line)}
-.stack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 64px;margin-top:40px}
-.stack h3{font-size:1.25rem;padding-bottom:12px;border-bottom:2px solid var(--text)}
-.stack dl>div{display:grid;grid-template-columns:minmax(0,11.5rem) minmax(0,1fr);gap:4px 18px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.stack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
+.stack-card{padding:22px;border-radius:14px;background:var(--bg)}
+.stack-icon{display:grid;place-items:center;width:44px;height:44px;margin-bottom:16px;border-radius:10px;background:var(--soft);color:var(--accent);font-size:1.25rem;font-weight:700}
+.stack h3{font-size:1.25rem}
+.stack dl>div{margin-top:16px}
 .stack dt{font-weight:600}
-.stack dd{display:flex;flex-wrap:wrap;gap:0 16px}
-.stack dd a{display:inline-flex;align-items:center;min-height:40px;color:var(--accent);font-size:1rem}
-.stack dd a:hover{text-decoration:underline;text-underline-offset:4px}
+.stack dd{display:flex;flex-wrap:wrap;gap:8px;margin-top:7px}
+.stack dd a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:8px;color:var(--accent);font-size:.95rem}
+.stack dd a:hover{border-color:var(--accent);background:var(--soft)}
 .also{margin-top:30px;color:var(--muted)}
 
 /* Sobre mí y contacto */
@@ -157,7 +159,7 @@ dialog::backdrop{background:#070c09c4}
 @media(max-width:1020px){
   .wrap{width:calc(100% - 48px)}
   .project.wide{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px}
-  .stack{grid-template-columns:minmax(0,1fr)}
+  .stack{grid-template-columns:repeat(2,minmax(0,1fr))}
   .profile{gap:36px}
 }
 @media(max-width:760px){
@@ -168,11 +170,10 @@ dialog::backdrop{background:#070c09c4}
   .brand-name{display:none}
   nav{flex:1;justify-content:space-evenly;gap:0}
   nav a{padding:0 5px;font-size:.95rem;white-space:nowrap}
-  .stack{gap:34px;margin-top:28px}
-  .stack dl>div{grid-template-columns:minmax(0,1fr);gap:0;padding:11px 0 3px}
+  .stack{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:26px}
   .hero,.project.wide,.profile,.contact-inner{grid-template-columns:minmax(0,1fr)}
   .hero{gap:34px;padding-block:34px 44px}
-  .hero h1{font-size:clamp(2.35rem,11.2vw,4rem)}
+  .hero h1{font-size:clamp(2.1rem,10.2vw,3.8rem)}
   .hero-name{margin-bottom:14px;font-size:1.08rem}
   .hero .lead{margin-top:16px;font-size:1.12rem}
   .hero-actions{margin:22px 0}
