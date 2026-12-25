@@ -1,7 +1,7 @@
 "use strict";
 const cases = {
   comanda: {
-    name:"Comanda",kind:"Full stack · Restaurantes · Repositorio privado",
+    name:"Comanda",kind:"Full stack · Restaurantes · Código privado",
     problem:"Los pedidos manuales pueden retrasar la atención y dificultar la separación de cuentas por comensal.",
     solution:"Una API conecta la aplicación de meseras y el panel de caja para registrar mesas, enviar pedidos y gestionar el cobro. El diseño contempla eventos en tiempo real y sincronización tras interrupciones de conexión.",
     features:["Pedidos agrupados por mesa y comensal.","Cobro completo o separado, pagos y recibos.","Cola de pedidos sin conexión y reenvío sin duplicados.","Autenticación y roles de operación."],
@@ -10,7 +10,7 @@ const cases = {
     gallery:[["comanda-dashboard","Panel de mesas y pedidos"],["comanda-login","Inicio de sesión"],["comanda-payment","Cobro de una mesa"],["comanda-dark","Panel de caja en modo oscuro"],["comanda-mobile-tables","Selección de mesas en móvil"],["comanda-mobile-order","Registro de pedido en móvil"]]
   },
   finca: {
-    name:"FincaTerra",kind:"Full Stack · Agrotech · Repositorio privado",
+    name:"FincaTerra",kind:"Full Stack · Agrotech · Código privado",
     problem:"Una finca necesita registrar producción, animales, cultivos e ingresos de forma consistente, sin depender de registros dispersos.",
     solution:"Un backend REST modular con cuatro áreas de negocio, trazabilidad de inventario y operaciones económicas, acompañado de una interfaz de gestión. Los contratos se documentan con OpenAPI y escenarios Gherkin.",
     features:["Avicultura: galpones, lotes, producción, mortalidad y ventas.","Ganado: identificación individual, compras, ventas, pesajes y sanidad.","Bijao: terrenos, siembra, cosecha, stock y ventas.","Finanzas: consolidación de ingresos y egresos por módulo."],
@@ -19,7 +19,7 @@ const cases = {
     gallery:[["finca-cover","Panel de gestión en escritorio y móvil"],["finca-dark","Vista en modo oscuro"],["finca-mobile","Panel y módulos móviles"],["finca-eggs","Producción avícola"],["finca-cattle","Composición del hato"],["finca-bijao","Gestión del cultivo de bijao"]]
   },
   tienda: {
-    name:"TendiVentas",kind:"Full stack · Comercio · Repositorio privado",
+    name:"TendiVentas",kind:"Full stack · Comercio · Código privado",
     problem:"Un comercio necesita controlar ventas, productos y movimientos de caja, incluso ante interrupciones de conexión.",
     solution:"Un punto de venta web y móvil con API, catálogo, control de inventario y reportes. El diseño incluye sincronización de ventas mediante cola local.",
     features:["Ventas, cobros, devoluciones y recibos.","Inventario, kardex, categorías y alertas de stock.","Apertura, cierre y arqueo de caja; reportes.","Modo offline, exportaciones e impresión térmica."],
@@ -34,7 +34,7 @@ const cases = {
     features:["Conversión de audio, PDF a Word y Word o Excel a PDF.","Eliminación de fondos, fotos a PDF o Word con OCR y conversión a Markdown.","Unión, división, organización, compresión y protección de PDF.","Temas claro y oscuro; instalación en Windows, Android, iPhone y iPad."],
     arch:[["Interfaz","React · TypeScript"],["API de trabajos","FastAPI"],["Procesamiento","FFmpeg · Tesseract"],["Resultados","Descarga de archivos"]],
     scope:"Diez herramientas de conversión y procesamiento disponibles en la web publicada y en las aplicaciones instalables.",
-    repo:"https://github.com/esneidermoo19/App-Zuapi",
+    demo:"https://zuapi.ttr.lat",repo:"https://github.com/esneidermoo19/App-Zuapi",
     gallery:[["zuapi-v2-home","Inicio y conversor de audio · tema claro"],["zuapi-v2-dark","Inicio · tema oscuro"],["zuapi-v2-convert","PDF a Word"],["zuapi-v2-office","Word y Excel a PDF"],["zuapi-v2-remove","Eliminar fondo de imágenes"],["zuapi-v2-merge","Unir o dividir PDF"],["zuapi-v2-organize","Organizar páginas de PDF"],["zuapi-v2-compress","Comprimir PDF"],["zuapi-v2-protect","Proteger o desbloquear PDF"],["zuapi-v2-photos","Fotos a PDF o Word con OCR"],["zuapi-v2-markdown","Convertir a Markdown"],["zuapi-v2-downloads","Instalación en Windows, Android y iPhone"],["zuapi-v2-mobile","Interfaz móvil · tema claro"],["zuapi-v2-mobile-dark","Interfaz móvil · tema oscuro"]]
   },
   contratos: {
@@ -44,7 +44,7 @@ const cases = {
     features:["Criolab pone un lote en cuarentena si se rompe la cadena de frío.","La Colmena certifica la miel según resultados de laboratorio.","La Asamblea valida la autorización de cada votante y evita votos duplicados.","AgroPay libera el pago tras la aprobación del lote y la confirmación del comprador.","GovTrust limita cada desembolso a un hito aprobado y al saldo disponible."],
     arch:[["Contratos","Solidity"],["Pruebas","Hardhat · Mocha · Chai"],["Red de pruebas","Ethereum Sepolia"],["Interacción opcional","MetaMask"]],
     scope:"El informe del proyecto documenta 220 pruebas aprobadas. Es un ejercicio académico sin auditoría externa que utiliza fondos de prueba.",
-    repo:"https://github.com/esneidermoo19/Contratos-Inteligentes",
+    demo:"https://contratos.ttr.lat",repo:"https://github.com/esneidermoo19/Contratos-Inteligentes",
     gallery:[["eth-portal-completo","Portal de los cinco contratos en escritorio"],["eth-01-portal-celular","Portal de los cinco contratos en celular"],["eth-02-frio-escritorio","Criolab · Cadena de frío en escritorio"],["eth-02-frio-celular","Criolab · Cadena de frío en celular"],["eth-03-miel-escritorio","La Colmena · Certificación de miel en escritorio"],["eth-03-miel-celular","La Colmena · Certificación de miel en celular"],["eth-04-votacion-escritorio","La Asamblea · Votación en escritorio"],["eth-04-votacion-celular","La Asamblea · Votación en celular"],["eth-05-agropay-escritorio","El Mercado · AgroPay en escritorio"],["eth-05-agropay-celular","El Mercado · AgroPay en celular"],["eth-06-govtrust-escritorio","La Obra · GovTrust en escritorio"],["eth-06-govtrust-celular","La Obra · GovTrust en celular"]]
   },
   hotel: {
@@ -59,83 +59,122 @@ const cases = {
   }
 };
 const root=document.documentElement;
-const themes=document.querySelector("#theme-toggle");
+const $=s=>document.querySelector(s);
+
+// Tema
+const themeToggle=$("#theme-toggle");
 function setTheme(theme){
   root.dataset.theme=theme;
-  themes.setAttribute("aria-label",theme==="dark"?"Activar tema claro":"Activar tema oscuro");
-  document.querySelector("#theme-icon").textContent=theme==="dark"?"☀":"☾";
-  document.querySelector("meta[name=theme-color]").content=theme==="dark"?"#111513":"#f8f8f3";
+  themeToggle.setAttribute("aria-label",theme==="dark"?"Activar tema claro":"Activar tema oscuro");
+  $("#theme-icon").textContent=theme==="dark"?"☀":"☾";
+  $("meta[name=theme-color]").content=theme==="dark"?"#101917":"#f8f8f3";
 }
 setTheme(root.dataset.theme);
-themes.addEventListener("click",()=>{const theme=root.dataset.theme==="dark"?"light":"dark";setTheme(theme);try{localStorage.setItem("em-theme",theme)}catch{}});
-const filterButtons=[...document.querySelectorAll("[data-filter]")];
-const projectCards=[...document.querySelectorAll(".project-card")];
-filterButtons.forEach(btn=>btn.addEventListener("click",()=>{
-  filterButtons.forEach(b=>{b.classList.toggle("active",b===btn);b.setAttribute("aria-pressed",String(b===btn))});
-  let count=0;
-  projectCards.forEach(card=>{card.hidden=btn.dataset.filter!=="all"&&!card.dataset.type.split(" ").includes(btn.dataset.filter);if(!card.hidden)count++});
-  document.querySelector("#result-count").textContent=count+" "+(count===1?"proyecto":"proyectos");
-}));
-const dialog=document.querySelector("#dialog");
-const caseContent=document.querySelector("#case-content");
-let opener=null;
-let galleryNav=null;
-function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e}
-function block(title,txt){const b=el("section","case-block");b.append(el("h3","",title),el("p","",txt));return b}
-function imageFor(asset,alt){const img=el("img");img.src="assets/"+asset+".webp";img.alt=alt;return img}
-function makeGallery(project){
-  const section=el("section","gallery");
-  section.append(el("h3","","Galería del proyecto"));
-  const figure=el("figure","gallery-figure"),stage=el("div","gallery-stage");
-  const img=imageFor(...project.gallery[0]);stage.append(img);
-  const controls=el("div","gallery-controls"),prev=el("button","","← Anterior"),next=el("button","","Siguiente →"),caption=el("figcaption","gallery-caption");
-  prev.type=next.type="button";caption.setAttribute("aria-live","polite");
-  controls.append(prev,caption,next);figure.append(stage,controls);section.append(figure);
-  const thumbs=el("div","gallery-thumbs");thumbs.setAttribute("aria-label","Seleccionar captura");
-  let index=0;
-  const buttons=project.gallery.map(([asset,desc],i)=>{const b=el("button");b.type="button";b.setAttribute("aria-label",desc);const thumb=imageFor(asset,"");thumb.loading="lazy";b.append(thumb);b.addEventListener("click",()=>select(i));thumbs.append(b);return b});
-  function select(i){index=(i+project.gallery.length)%project.gallery.length;const [asset,desc]=project.gallery[index];img.src="assets/"+asset+".webp";img.alt=desc;caption.textContent=(index+1)+"/"+project.gallery.length+" · "+desc;buttons.forEach((b,j)=>b.setAttribute("aria-pressed",String(j===index)));thumbs.scrollLeft=buttons[index].offsetLeft-buttons[0].offsetLeft-(thumbs.clientWidth-buttons[index].offsetWidth)/2}
-  prev.addEventListener("click",()=>select(index-1));next.addEventListener("click",()=>select(index+1));
-  galleryNav=delta=>select(index+delta);
-  section.append(thumbs);select(0);return section;
-}
-function showCase(id,button){
-  const p=cases[id];if(!p)return;opener=button;galleryNav=null;
-  document.querySelector("#case-kind").textContent=p.kind;document.querySelector("#case-title").textContent=p.name;
-  caseContent.replaceChildren();
-  if(p.gallery)caseContent.append(makeGallery(p));
-  caseContent.append(block("Problema",p.problem),block("Solución",p.solution));
-  const f=el("section","case-block"),list=el("ul");f.append(el("h3","","Funcionalidades"));p.features.forEach(x=>list.append(el("li","",x)));f.append(list);caseContent.append(f);
-  const tech=el("section","case-block"),row=el("div","case-arch");tech.append(el("h3","","Arquitectura conceptual"));p.arch.forEach(([a,b])=>{const node=el("div");node.append(el("strong","",a),el("small","",b));row.append(node)});tech.append(row);caseContent.append(tech,block("Alcance",p.scope));
-  if(p.repo){const actions=el("div","case-actions"),a=el("a","btn primary","Ver repositorio en GitHub ↗");a.href=p.repo;a.target="_blank";a.rel="noopener noreferrer";actions.append(a);caseContent.append(actions)}
-  dialog.showModal();dialog.scrollTop=0;document.body.style.overflow="hidden";dialog.querySelector(".close-dialog").focus();
-}
-document.querySelectorAll("[data-case]").forEach(b=>b.addEventListener("click",()=>showCase(b.dataset.case,b)));
-dialog.querySelector(".close-dialog").addEventListener("click",()=>dialog.close());
-dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
-dialog.addEventListener("keydown",e=>{if(galleryNav&&e.key==="ArrowLeft"){e.preventDefault();galleryNav(-1)}if(galleryNav&&e.key==="ArrowRight"){e.preventDefault();galleryNav(1)}});
-dialog.addEventListener("close",()=>{document.body.style.overflow="";opener?.focus();galleryNav=null});
+themeToggle.addEventListener("click",()=>{const theme=root.dataset.theme==="dark"?"light":"dark";setTheme(theme);try{localStorage.setItem("em-theme",theme)}catch{}});
 
-// The featured visual and its title open the same case.
+// Filtros
+const filterButtons=[...document.querySelectorAll("[data-filter]")];
+const projects=[...document.querySelectorAll(".project")];
+filterButtons.forEach(btn=>btn.addEventListener("click",()=>{
+  const filter=btn.dataset.filter;
+  filterButtons.forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));
+  projects.forEach(p=>p.hidden=filter!=="all"&&!p.dataset.type.split(" ").includes(filter));
+  $("#result-count").textContent=projects.filter(p=>!p.hidden).length+" proyectos";
+}));
+
+// Casos de estudio: cada uno tiene su propio enlace, #proyecto-<id>
+const dialog=$("#dialog"),caseContent=$("#case-content");
+let galleryNav=null,opener=null,openedHere=false;
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e}
+function block(title,...nodes){const b=el("section","case-block");b.append(el("h3","",title),...nodes);return b}
+function link(cls,text,href){const a=el("a",cls,text);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a}
+function image(asset,alt,small){const img=el("img");img.src="assets/"+(small?"sm/":"")+asset+".webp";img.alt=alt;return img}
+function makeGallery({gallery}){
+  const section=el("section","gallery"),stage=el("div","gallery-stage"),img=image(gallery[0][0],"");
+  section.setAttribute("aria-label","Capturas");stage.append(img);
+  const bar=el("div","gallery-bar"),caption=el("p","gallery-caption"),steps=el("div","steps"),prev=el("button","","←"),next=el("button","","→");
+  prev.type=next.type="button";prev.setAttribute("aria-label","Captura anterior");next.setAttribute("aria-label","Captura siguiente");
+  caption.setAttribute("aria-live","polite");steps.append(prev,next);bar.append(caption,steps);
+  const thumbs=el("div","gallery-thumbs");
+  let index=0;
+  const buttons=gallery.map(([asset,desc],i)=>{const b=el("button"),t=image(asset,"",true);b.type="button";b.setAttribute("aria-label",desc);t.loading="lazy";b.append(t);b.addEventListener("click",()=>select(i));thumbs.append(b);return b});
+  function select(i){
+    index=(i+gallery.length)%gallery.length;
+    const [asset,desc]=gallery[index];
+    img.src="assets/"+asset+".webp";img.alt=desc;
+    caption.textContent=desc+" ("+(index+1)+"\u00a0de\u00a0"+gallery.length+")";
+    buttons.forEach((b,j)=>b.setAttribute("aria-pressed",String(j===index)));
+    thumbs.scrollLeft=buttons[index].offsetLeft-(thumbs.clientWidth-buttons[index].offsetWidth)/2;
+  }
+  prev.addEventListener("click",()=>select(index-1));next.addEventListener("click",()=>select(index+1));
+  let x=null;
+  stage.addEventListener("touchstart",e=>{x=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
+  stage.addEventListener("touchend",e=>{if(x===null)return;const d=e.changedTouches[0].clientX-x;x=null;if(Math.abs(d)>45)select(index+(d<0?1:-1))},{passive:true});
+  galleryNav=delta=>select(index+delta);
+  section.append(stage,bar,thumbs);select(0);return section;
+}
+function openCase(id){
+  const p=cases[id];
+  $("#case-title").textContent=p.name;$("#case-kind").textContent=p.kind;
+  const nodes=[el("p","case-lead",p.problem)];
+  if(p.demo||p.repo){const row=el("div","case-actions");if(p.demo)row.append(link("btn primary","Abrir demo",p.demo));if(p.repo)row.append(link("btn outline","Ver código en GitHub",p.repo));nodes.push(row)}
+  nodes.push(makeGallery(p),block("Solución",el("p","",p.solution)));
+  const list=el("ul");p.features.forEach(f=>list.append(el("li","",f)));nodes.push(block("Qué hace",list));
+  const arch=el("dl","case-arch");p.arch.forEach(([a,b])=>{const row=el("div");row.append(el("dt","",a),el("dd","",b));arch.append(row)});
+  nodes.push(block("Arquitectura",arch),block("Alcance",el("p","",p.scope)));
+  caseContent.replaceChildren(...nodes);
+  if(!dialog.open)dialog.showModal();
+  dialog.scrollTop=0;document.body.style.overflow="hidden";$(".close-dialog").focus({preventScroll:true});
+}
+function caseInUrl(){const id=location.hash.startsWith("#proyecto-")?location.hash.slice(10):"";return Object.hasOwn(cases,id)?id:null}
+function syncCase(){const id=caseInUrl();if(id)openCase(id);else if(dialog.open)dialog.close()}
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#proyecto-"]');if(a){opener=a;openedHere=true}});
+addEventListener("hashchange",syncCase);
+$(".close-dialog").addEventListener("click",()=>dialog.close());
+dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
+dialog.addEventListener("keydown",e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d&&galleryNav){e.preventDefault();galleryNav(d)}});
+dialog.addEventListener("close",()=>{
+  document.body.style.overflow="";galleryNav=null;
+  if(caseInUrl()){if(openedHere)history.back();else history.replaceState(null,"",location.pathname+location.search)}
+  openedHere=false;opener?.focus({preventScroll:true});opener=null;
+});
+syncCase();
+
+// Proyecto destacado: [caso, captura de escritorio, captura de celular]
 const highlights=[
   ["comanda","comanda-dashboard","comanda-mobile-order"],
-  ["finca","finca-dark",null],
-  ["contratos","eth-01-portal-escritorio","eth-01-portal-celular"],
   ["tienda","tendi-dark","tendi-mobile"],
+  ["finca","finca-dark",null],
   ["zuapi","zuapi-v2-home","zuapi-v2-mobile"],
+  ["contratos","eth-01-portal-escritorio","eth-01-portal-celular"],
   ["hotel","hotel-dashboard","hotel-mobile"]
 ];
 let current=0;
-const spot=document.querySelector(".spot");
 function moveHighlight(delta){
   current=(current+delta+highlights.length)%highlights.length;
-  const [key,wide,small]=highlights[current],name=cases[key].name;
-  spot.querySelectorAll("[data-case]").forEach(b=>b.dataset.case=key);
-  spot.querySelector(".stage").setAttribute("aria-label","Ver "+name);
-  spot.querySelector(".spot-title").textContent=name+" ↗";
-  spot.querySelector(".steps span").textContent="0"+(current+1)+" / 0"+highlights.length;
-  spot.querySelector(".desk").replaceChildren(imageFor(wide,name+" en escritorio"));
-  spot.querySelector(".phone").hidden=!small;
-  if(small)spot.querySelector(".phone").replaceChildren(imageFor(small,name+" en celular"));
+  const [id,wide,small]=highlights[current],name=cases[id].name,stage=$(".stage"),phone=$(".phone");
+  stage.href="#proyecto-"+id;stage.dataset.themeCase=id;stage.setAttribute("aria-label","Ver el caso de "+name);
+  $(".spot-title").textContent=name;
+  $(".desk").replaceChildren(image(wide,""));
+  phone.hidden=!small;
+  if(small)phone.replaceChildren(image(small,"",true));
 }
-spot.querySelectorAll(".steps button").forEach((b,i)=>b.onclick=()=>moveHighlight(i?1:-1));
+document.querySelectorAll(".spot .steps button").forEach((b,i)=>b.addEventListener("click",()=>moveHighlight(i?1:-1)));
+
+// Tecnologías: muestra los proyectos donde se usó cada una
+const techButtons=[...document.querySelectorAll("[data-uses]")];
+techButtons.forEach(btn=>btn.addEventListener("click",()=>{
+  const uses=btn.dataset.uses.split(" ");
+  techButtons.forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));
+  document.querySelectorAll("[data-project]").forEach(a=>a.hidden=!uses.includes(a.dataset.project));
+  $(".stack-projects").classList.toggle("single",uses.length===1);
+  $("#stack-now").textContent=btn.textContent+", en "+uses.length+(uses.length===1?" proyecto":" proyectos");
+}));
+
+// Copiar correo
+const copy=$("#copy-mail");
+copy.addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(copy.dataset.mail);copy.textContent="Correo copiado"}
+  catch{getSelection().selectAllChildren($(".mail"));copy.textContent="Correo seleccionado"}
+  setTimeout(()=>copy.textContent="Copiar correo",2500);
+});
