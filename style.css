@@ -105,22 +105,24 @@ nav a:hover{color:var(--accent)}
 .project.big:nth-child(even) .scene{order:1}
 .project.big h3{font-size:2.3rem}
 .minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:72px;padding-top:56px;border-top:1px solid var(--line)}
-.project.mini{gap:16px}.project.mini h3{font-size:1.4rem}.mini .btn.small{padding:0 15px}.mini .project-links{gap:8px 12px}
+/* Las tres tarjetas comparten filas, así los botones quedan a la misma altura aunque cambie el texto. */
+.project.mini{display:grid;grid-row:span 6;grid-template-rows:subgrid;gap:0;align-items:start}.mini .project-copy{display:contents}.mini h3{margin-top:16px}.mini :is(.used,.project-links){justify-self:start;margin-top:0}.mini .used{margin-top:16px}
+.project.mini h3{font-size:1.4rem}.mini .btn.small{padding:0 15px}.mini .project-links{gap:8px 12px}
 
 /* Tecnologías */
-.stack-section{background:var(--panel);border-block:1px solid var(--line)}
+.stack-section{border-block:1px solid var(--line)}
 .stack-section .section{padding-block:56px}
 .strip{display:grid;grid-template-columns:repeat(12,auto);justify-content:space-between;gap:26px 12px;margin-top:30px}
 .strip li{display:grid;justify-items:center;gap:10px;font-size:1rem;font-weight:550;text-align:center}
 .strip svg{width:38px;height:38px;fill:currentColor}
 
 /* Sobre mí y contacto */
-.profile{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:72px;align-items:start}
-.profile .lead{margin:22px 0 30px}
-.method{counter-reset:m;display:grid;gap:14px;max-width:38em}
-.method li{counter-increment:m;position:relative;padding-left:40px;color:var(--muted)}
-.method li::before{content:counter(m);position:absolute;left:0;top:0;font-weight:700;color:var(--accent)}
-.method strong{display:block;color:var(--text)}
+.profile{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px 72px;align-items:center}
+.profile .lead{margin-top:22px}
+.method{counter-reset:m;grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.method li{counter-increment:m;padding-top:18px;border-top:2px solid var(--accent);color:var(--muted);text-wrap:pretty}
+.method li::before{content:counter(m);display:block;font-size:1.6rem;line-height:1.2;font-weight:700;color:var(--accent)}
+.method strong{display:block;margin:4px 0;font-size:1.2rem;color:var(--text)}
 .education{padding:30px;border-radius:18px;background:var(--soft)}
 .education h3{font-size:1.45rem;margin-bottom:8px}
 .education dt{margin-top:18px;color:var(--muted);font-size:.95rem}
@@ -160,7 +162,7 @@ dialog::backdrop{background:#070c09c4}
 
 @media(max-width:1020px){
   .wrap{width:calc(100% - 48px)}
-  .profile{gap:36px}
+  .profile{gap:40px 36px}
 }
 @media(max-width:760px){
   html{scroll-padding-top:72px}
@@ -177,6 +179,11 @@ dialog::backdrop{background:#070c09c4}
   .hero .lead{margin-top:16px;font-size:1.12rem}
   .hero-actions{margin:22px 0}
   .stage,.scene{border-radius:16px}
+  .profile{gap:32px}
+  .method{grid-template-columns:minmax(0,1fr);gap:16px}
+  .method li{position:relative;padding:0 0 0 40px;border:0}
+  .method li::before{position:absolute;left:0;top:0;font-size:1.2rem;line-height:1.5}
+  .method strong{margin:0;font-size:1.1rem}
   .contact-inner{gap:30px;padding-block:56px}
   .dialog-header{padding:14px 18px}
   #case-content{padding:20px 18px 28px}
@@ -189,9 +196,8 @@ dialog::backdrop{background:#070c09c4}
   .project.big:nth-child(even) .scene{order:0}
   .project.big h3{font-size:1.9rem}
   .minis{grid-template-columns:minmax(0,1fr);gap:44px;margin-top:48px;padding-top:40px}
-  .mini.project{display:grid;grid-template-columns:44% minmax(0,1fr);gap:0 16px;align-items:center}
-  .mini .project-copy{display:contents}
-  .mini .scene{grid-row:1/3}.mini h3{align-self:end}.mini .area{align-self:start;margin:3px 0 0}
+  .mini.project{grid-row:auto;grid-template-rows:none;grid-template-columns:44% minmax(0,1fr);gap:0 16px;align-items:center}
+  .mini .scene{grid-row:1/3}.mini h3{align-self:end;margin-top:0}.mini .area{align-self:start;margin:3px 0 0}
   .mini :is(.desc,.used,.project-links){grid-column:1/-1}.mini .desc{margin-top:14px}
   .strip{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 6px}.strip svg{width:32px;height:32px}.strip li{font-size:.9rem}
   .layer{grid-template-columns:minmax(0,1fr);gap:14px;padding:20px}
