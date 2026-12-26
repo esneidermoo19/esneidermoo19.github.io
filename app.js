@@ -7,7 +7,7 @@ const cases = {
     features:["Pedidos agrupados por mesa y comensal.","Cobro completo o separado, pagos y recibos.","Cola de pedidos sin conexión y reenvío sin duplicados.","Autenticación y roles de operación."],
     arch:[["App móvil","React Native · Expo"],["API y eventos","Go · Chi · WebSockets"],["Caja web","React · TypeScript"],["Persistencia","PostgreSQL"]],
     scope:"Tres componentes integrados: API, panel de caja y app móvil. El código fuente permanece privado.",
-    gallery:[["comanda-dashboard","Panel de mesas y pedidos"],["comanda-login","Inicio de sesión"],["comanda-payment","Cobro de una mesa"],["comanda-dark","Panel de caja en modo oscuro"],["comanda-mobile-tables","Selección de mesas en móvil"],["comanda-mobile-order","Registro de pedido en móvil"]]
+    gallery:[["comanda-dashboard","Panel de mesas y pedidos"],["comanda-login","Inicio de sesión"],["comanda-payment","Cobro de una mesa"],["comanda-dark","Panel de caja en modo oscuro"],["cel/comanda-mobile-tables","Selección de mesas en móvil"],["cel/comanda-mobile-order","Registro de pedido en móvil"]]
   },
   finca: {
     name:"FincaTerra",kind:"Full Stack · Agrotech · Código privado",
@@ -16,7 +16,7 @@ const cases = {
     features:["Avicultura: galpones, lotes, producción, mortalidad y ventas.","Ganado: identificación individual, compras, ventas, pesajes y sanidad.","Bijao: terrenos, siembra, cosecha, stock y ventas.","Finanzas: consolidación de ingresos y egresos por módulo."],
     arch:[["Contratos","OpenAPI · Gherkin"],["Servicios","FastAPI · módulos REST"],["Persistencia","SQLAlchemy · PostgreSQL"],["Calidad","pytest · Alembic"]],
     scope:"Cuatro módulos de negocio, documentación y pruebas automatizadas. El código fuente permanece privado.",
-    gallery:[["finca-cover","Panel de gestión en escritorio y móvil"],["finca-dark","Vista en modo oscuro"],["finca-mobile","Panel y módulos móviles"],["finca-eggs","Producción avícola"],["finca-cattle","Composición del hato"],["finca-bijao","Gestión del cultivo de bijao"]]
+    gallery:[["finca-eggs","Producción avícola"],["cel/finca-avicola","Producción avícola en celular"],["cel/finca-ganado","Ganado en celular"],["finca-cattle","Composición del hato"],["finca-bijao","Gestión del cultivo de bijao"]]
   },
   tienda: {
     name:"TendiVentas",kind:"Full stack · Comercio · Código privado",
@@ -25,7 +25,7 @@ const cases = {
     features:["Ventas, cobros, devoluciones y recibos.","Inventario, kardex, categorías y alertas de stock.","Apertura, cierre y arqueo de caja; reportes.","Modo offline, exportaciones e impresión térmica."],
     arch:[["Cliente","Flutter · Riverpod"],["Servicios","FastAPI · REST"],["Persistencia","PostgreSQL · SQLAlchemy"],["Calidad","pytest"]],
     scope:"Proyecto de punto de venta web y Android. El código fuente permanece privado.",
-    gallery:[["tendi-pos","Punto de venta y catálogo"],["tendi-payment","Flujo de cobro"],["tendi-inventory","Inventario de productos"],["tendi-dark","Modo oscuro"],["tendi-mobile","Punto de venta en móvil"],["tendi-login","Inicio de sesión"]]
+    gallery:[["tendi-pos","Punto de venta y catálogo"],["tendi-payment","Flujo de cobro"],["tendi-inventory","Inventario de productos"],["tendi-dark","Modo oscuro"],["cel/tendi-mobile","Punto de venta en móvil"],["tendi-login","Inicio de sesión"]]
   },
   zuapi: {
     name:"App-Zuapi",kind:"Full stack · Utilidades · Código público",
@@ -35,7 +35,7 @@ const cases = {
     arch:[["Interfaz","React · TypeScript"],["API de trabajos","FastAPI"],["Procesamiento","FFmpeg · Tesseract"],["Resultados","Descarga de archivos"]],
     scope:"Diez herramientas de conversión y procesamiento disponibles en la web publicada y en las aplicaciones instalables.",
     demo:"https://zuapi.ttr.lat",repo:"https://github.com/esneidermoo19/App-Zuapi",
-    gallery:[["zuapi-v2-home","Inicio y conversor de audio · tema claro"],["zuapi-v2-dark","Inicio · tema oscuro"],["zuapi-v2-convert","PDF a Word"],["zuapi-v2-office","Word y Excel a PDF"],["zuapi-v2-remove","Eliminar fondo de imágenes"],["zuapi-v2-merge","Unir o dividir PDF"],["zuapi-v2-organize","Organizar páginas de PDF"],["zuapi-v2-compress","Comprimir PDF"],["zuapi-v2-protect","Proteger o desbloquear PDF"],["zuapi-v2-photos","Fotos a PDF o Word con OCR"],["zuapi-v2-markdown","Convertir a Markdown"],["zuapi-v2-downloads","Instalación en Windows, Android y iPhone"],["zuapi-v2-mobile","Interfaz móvil · tema claro"],["zuapi-v2-mobile-dark","Interfaz móvil · tema oscuro"]]
+    gallery:[["zuapi-v2-home","Inicio y conversor de audio · tema claro"],["zuapi-v2-dark","Inicio · tema oscuro"],["zuapi-v2-convert","PDF a Word"],["zuapi-v2-office","Word y Excel a PDF"],["zuapi-v2-remove","Eliminar fondo de imágenes"],["zuapi-v2-merge","Unir o dividir PDF"],["zuapi-v2-organize","Organizar páginas de PDF"],["zuapi-v2-compress","Comprimir PDF"],["zuapi-v2-protect","Proteger o desbloquear PDF"],["zuapi-v2-photos","Fotos a PDF o Word con OCR"],["zuapi-v2-markdown","Convertir a Markdown"],["zuapi-v2-downloads","Instalación en Windows, Android y iPhone"],["cel/zuapi-v2-mobile","Interfaz móvil · tema claro"],["cel/zuapi-v2-mobile-dark","Interfaz móvil · tema oscuro"]]
   },
   contratos: {
     name:"Contratos Inteligentes",kind:"Blockchain · Proyecto académico · Código público",
@@ -45,7 +45,7 @@ const cases = {
     arch:[["Contratos","Solidity"],["Pruebas","Hardhat · Mocha · Chai"],["Red de pruebas","Ethereum Sepolia"],["Interacción opcional","MetaMask"]],
     scope:"El informe del proyecto documenta 220 pruebas aprobadas. Es un ejercicio académico sin auditoría externa que utiliza fondos de prueba.",
     demo:"https://contratos.ttr.lat",repo:"https://github.com/esneidermoo19/Contratos-Inteligentes",
-    gallery:[["eth-portal-completo","Portal de los cinco contratos en escritorio"],["eth-01-portal-celular","Portal de los cinco contratos en celular"],["eth-02-frio-escritorio","Criolab · Cadena de frío en escritorio"],["eth-02-frio-celular","Criolab · Cadena de frío en celular"],["eth-03-miel-escritorio","La Colmena · Certificación de miel en escritorio"],["eth-03-miel-celular","La Colmena · Certificación de miel en celular"],["eth-04-votacion-escritorio","La Asamblea · Votación en escritorio"],["eth-04-votacion-celular","La Asamblea · Votación en celular"],["eth-05-agropay-escritorio","El Mercado · AgroPay en escritorio"],["eth-05-agropay-celular","El Mercado · AgroPay en celular"],["eth-06-govtrust-escritorio","La Obra · GovTrust en escritorio"],["eth-06-govtrust-celular","La Obra · GovTrust en celular"]]
+    gallery:[["eth-portal-completo","Portal de los cinco contratos en escritorio"],["cel/eth-01-portal-celular","Portal de los cinco contratos en celular"],["eth-02-frio-escritorio","Criolab · Cadena de frío en escritorio"],["cel/eth-02-frio-celular","Criolab · Cadena de frío en celular"],["eth-03-miel-escritorio","La Colmena · Certificación de miel en escritorio"],["cel/eth-03-miel-celular","La Colmena · Certificación de miel en celular"],["eth-04-votacion-escritorio","La Asamblea · Votación en escritorio"],["cel/eth-04-votacion-celular","La Asamblea · Votación en celular"],["eth-05-agropay-escritorio","El Mercado · AgroPay en escritorio"],["cel/eth-05-agropay-celular","El Mercado · AgroPay en celular"],["eth-06-govtrust-escritorio","La Obra · GovTrust en escritorio"],["cel/eth-06-govtrust-celular","La Obra · GovTrust en celular"]]
   },
   hotel: {
     name:"Hotel Fast",kind:"Full stack · Hotelería · Código público",
@@ -55,7 +55,7 @@ const cases = {
     arch:[["Cliente web","React · TypeScript · Vite"],["Cliente multiplataforma","Flutter · Dart"],["API y persistencia","FastAPI · SQLAlchemy · PostgreSQL"],["Calidad y migraciones","pytest · Alembic"]],
     scope:"Repositorio público con código y documentación. Las capturas muestran la interfaz web real ejecutada localmente con datos de demostración ficticios.",
     repo:"https://github.com/esneidermoo19/Hotel_Fast",
-    gallery:[["hotel-dashboard","Panel de recepción y estado de habitaciones"],["hotel-mobile","Panel de recepción en celular"],["hotel-habitaciones","Gestión de habitaciones y limpieza"],["hotel-calendario","Calendario de reservas"],["hotel-reservas","Listado de reservas"],["hotel-reportes","Reportes de ingresos, ocupación y consumos"],["hotel-login","Inicio de sesión"]]
+    gallery:[["hotel-dashboard","Panel de recepción y estado de habitaciones"],["cel/hotel-mobile","Panel de recepción en celular"],["hotel-habitaciones","Gestión de habitaciones y limpieza"],["hotel-calendario","Calendario de reservas"],["hotel-reservas","Listado de reservas"],["hotel-reportes","Reportes de ingresos, ocupación y consumos"],["hotel-login","Inicio de sesión"]]
   }
 };
 const root=document.documentElement;
@@ -72,23 +72,14 @@ function setTheme(theme){
 setTheme(root.dataset.theme);
 themeToggle.addEventListener("click",()=>{const theme=root.dataset.theme==="dark"?"light":"dark";setTheme(theme);try{localStorage.setItem("em-theme",theme)}catch{}});
 
-// Filtros
-const filterButtons=[...document.querySelectorAll("[data-filter]")];
-const projects=[...document.querySelectorAll(".project")];
-filterButtons.forEach(btn=>btn.addEventListener("click",()=>{
-  const filter=btn.dataset.filter;
-  filterButtons.forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));
-  projects.forEach(p=>p.hidden=filter!=="all"&&!p.dataset.type.split(" ").includes(filter));
-  $("#result-count").textContent=projects.filter(p=>!p.hidden).length+" proyectos";
-}));
-
 // Casos de estudio: cada uno tiene su propio enlace, #proyecto-<id>
 const dialog=$("#dialog"),caseContent=$("#case-content");
 let galleryNav=null,opener=null,openedHere=false;
 function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e}
 function block(title,...nodes){const b=el("section","case-block");b.append(el("h3","",title),...nodes);return b}
 function link(cls,text,href){const a=el("a",cls,text);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a}
-function image(asset,alt,small){const img=el("img");img.src="assets/"+(small?"sm/":"")+asset+".webp";img.alt=alt;return img}
+function src(asset,small){return "assets/"+(small?asset.replace(/^(cel\/)?/,"$1sm/"):asset)+".webp"}
+function image(asset,alt,small){const img=el("img");img.src=src(asset,small);img.alt=alt;return img}
 function makeGallery({gallery}){
   const section=el("section","gallery"),stage=el("div","gallery-stage"),img=image(gallery[0][0],"");
   section.setAttribute("aria-label","Capturas");stage.append(img);
@@ -101,7 +92,7 @@ function makeGallery({gallery}){
   function select(i){
     index=(i+gallery.length)%gallery.length;
     const [asset,desc]=gallery[index];
-    img.src="assets/"+asset+".webp";img.alt=desc;
+    img.src=src(asset);img.alt=desc;
     caption.textContent=desc+" ("+(index+1)+"\u00a0de\u00a0"+gallery.length+")";
     buttons.forEach((b,j)=>b.setAttribute("aria-pressed",String(j===index)));
     thumbs.scrollLeft=buttons[index].offsetLeft-(thumbs.clientWidth-buttons[index].offsetWidth)/2;
@@ -142,12 +133,12 @@ syncCase();
 
 // Proyecto destacado: [caso, captura de escritorio, captura de celular]
 const highlights=[
-  ["comanda","comanda-dashboard","comanda-mobile-order"],
-  ["tienda","tendi-dark","tendi-mobile"],
-  ["finca","finca-dark",null],
-  ["zuapi","zuapi-v2-home","zuapi-v2-mobile"],
-  ["contratos","eth-01-portal-escritorio","eth-01-portal-celular"],
-  ["hotel","hotel-dashboard","hotel-mobile"]
+  ["comanda","comanda-dashboard","cel/comanda-mobile-order"],
+  ["tienda","tendi-dark","cel/tendi-mobile"],
+  ["finca","finca-cattle","cel/finca-ganado"],
+  ["zuapi","zuapi-v2-home","cel/zuapi-v2-mobile"],
+  ["contratos","eth-01-portal-escritorio","cel/eth-01-portal-celular"],
+  ["hotel","hotel-dashboard","cel/hotel-mobile"]
 ];
 let current=0;
 function moveHighlight(delta){
@@ -160,16 +151,6 @@ function moveHighlight(delta){
   if(small)phone.replaceChildren(image(small,"",true));
 }
 document.querySelectorAll(".spot .steps button").forEach((b,i)=>b.addEventListener("click",()=>moveHighlight(i?1:-1)));
-
-// Tecnologías: muestra los proyectos donde se usó cada una
-const techButtons=[...document.querySelectorAll("[data-uses]")];
-techButtons.forEach(btn=>btn.addEventListener("click",()=>{
-  const uses=btn.dataset.uses.split(" ");
-  techButtons.forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));
-  document.querySelectorAll("[data-project]").forEach(a=>a.hidden=!uses.includes(a.dataset.project));
-  $(".stack-projects").classList.toggle("single",uses.length===1);
-  $("#stack-now").textContent=btn.textContent+", en "+uses.length+(uses.length===1?" proyecto":" proyectos");
-}));
 
 // Copiar correo
 const copy=$("#copy-mail");
